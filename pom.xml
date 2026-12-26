@@ -7,8 +7,28 @@
     <groupId>org.example</groupId>
     <artifactId>MevenWorking</artifactId>
     <version>1.0-SNAPSHOT-${author.name}</version>
-
+   <packaging>jar</packaging>
+<!--    <repositories>-->
+<!--        <repository>-->
+<!--&lt;!&ndash;            see here we are overriding the parent pom repository tag, ye &ndash;&gt;-->
+<!--            <id>-->
+<!--       company-repo-->
+<!--            </id>-->
+<!--            <url>-->
+<!--                https://repo.anupamsharma.in/maven-->
+<!--            </url>-->
+<!--        </repository>-->
+<!--    </repositories>-->
+    <dependencies>
+        <dependency>
+            <groupId>mysql</groupId>
+            <artifactId>mysql-connector-java</artifactId>
+            <version>8.0.33</version>
+        </dependency>
+    </dependencies>
     <properties>
+        <!-- Source: https://mvnrepository.com/artifact/mysql/mysql-connector-java -->
+
         <maven.compiler.source>24</maven.compiler.source>
         <author.name>Anupam</author.name>
         <maven.compiler.target>24</maven.compiler.target>
